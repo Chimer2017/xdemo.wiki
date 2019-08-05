@@ -26,6 +26,13 @@ This will serve as a guide to installing and running the MVoovies application. Y
 
 ## NEEDS TO BE HANDLED
 
+### Elements of Application that Communicate with MVIS
+1. The main table renders data from MVIS
+2. Filters - each of the filters when clicked sends a specific request to MVIS asking for a filtered data collection. In the case multiple filters are selected, a multiple query MVIS request is built on the front end and then sent to MVIS.
+3. Movie Information Panel - when selecting a movie from the main table, a request to MVIS is made asking for specific movie information.
+
+
+
 
 
 
